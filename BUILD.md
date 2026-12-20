@@ -46,6 +46,8 @@ device.
   checks, parameter validation/normalization, 2 MiB read limit.
 - Installed and launched `com.otatracker.vivo` v1.1.1; process stayed alive
   with no `FATAL EXCEPTION` in logcat.
+- Tested on **iQOO Neo 10** only; should work on all vivo/iQOO phones
+  (Android 8.0+ / minSdk 26).
 - Python checker test suite still passes: 20 tests OK.
 
 ## Rebuild notes
