@@ -5,6 +5,11 @@ Hardened rebuild of the vivo/iQOO India OTA checker Android app
 permission: `INTERNET` only), plus the matching fixed Python reference checker
 and web UI.
 
+## Compatibility
+
+- Tested on **iQOO Neo 10** only.
+- Should work on all vivo/iQOO phones (Android 8.0+ / minSdk 26).
+
 ## Download
 
 Get the signed APK and full source archive from the
