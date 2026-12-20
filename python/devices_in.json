@@ -1,0 +1,92 @@
+[
+  {
+    "brand": "iQOO",
+    "name": "iQOO Neo 10",
+    "model": "PD2453F_EX",
+    "public_model": "I2405",
+    "default_sw": "17.2.11.5.W30",
+    "vgc_sw": "17.2.1",
+    "vgc_cu": "V000"
+  },
+  {
+    "brand": "iQOO",
+    "name": "iQOO 13",
+    "model": "PD2408F_EX",
+    "public_model": "I2401",
+    "default_sw": "15.0.8.2.W30",
+    "vgc_sw": "1.1.1",
+    "vgc_cu": "V000"
+  },
+  {
+    "brand": "iQOO",
+    "name": "iQOO 12",
+    "model": "PD2307F_EX",
+    "public_model": "I2220",
+    "default_sw": "15.0.10.2.W30",
+    "vgc_sw": "1.1.1",
+    "vgc_cu": "V000"
+  },
+  {
+    "brand": "iQOO",
+    "name": "iQOO Neo 9 Pro",
+    "model": "PD2338F_EX",
+    "public_model": "I2304",
+    "default_sw": "15.0.10.1.W30",
+    "vgc_sw": "1.1.1",
+    "vgc_cu": "V000"
+  },
+  {
+    "brand": "iQOO",
+    "name": "iQOO Neo 7 Pro",
+    "model": "PD2232F_EX",
+    "public_model": "I2217",
+    "default_sw": "14.0.10.1.W30",
+    "vgc_sw": "1.1.1",
+    "vgc_cu": "V000"
+  },
+  {
+    "brand": "vivo",
+    "name": "vivo X200",
+    "model": "PD2415F_EX",
+    "public_model": "V2415",
+    "default_sw": "15.0.10.1.W30",
+    "vgc_sw": "1.1.1",
+    "vgc_cu": "V000"
+  },
+  {
+    "brand": "vivo",
+    "name": "vivo X200 Pro",
+    "model": "PD2405F_EX",
+    "public_model": "V2413",
+    "default_sw": "15.0.10.1.W30",
+    "vgc_sw": "1.1.1",
+    "vgc_cu": "V000"
+  },
+  {
+    "brand": "vivo",
+    "name": "vivo X100",
+    "model": "PD2309F_EX",
+    "public_model": "V2308",
+    "default_sw": "15.0.10.1.W30",
+    "vgc_sw": "1.1.1",
+    "vgc_cu": "V000"
+  },
+  {
+    "brand": "vivo",
+    "name": "vivo X100 Pro",
+    "model": "PD2324F_EX",
+    "public_model": "V2309",
+    "default_sw": "15.0.10.1.W30",
+    "vgc_sw": "1.1.1",
+    "vgc_cu": "V000"
+  },
+  {
+    "brand": "vivo",
+    "name": "vivo V40",
+    "model": "PD2363F_EX",
+    "public_model": "V2348",
+    "default_sw": "15.0.10.1.W30",
+    "vgc_sw": "1.1.1",
+    "vgc_cu": "V000"
+  }
+]

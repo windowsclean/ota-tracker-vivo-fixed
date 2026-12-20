@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d1117" />
+  <title>Vivo / iQOO India OTA Checker</title>
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+  <link rel="apple-touch-icon" href="/icon-192.png" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-wrap">
+        <div class="brand-badge">IN</div>
+        <div>
+          <h1>Vivo / iQOO India OTA Checker</h1>
+          <p class="subtitle">Official vivoglobal.com firmware &amp; checksum lookup</p>
+        </div>
+      </div>
+      <span class="region-pill">Region: IN · W30</span>
+    </header>
+
+    <main class="content">
+      <section class="card query-card">
+        <div class="section-head">
+          <h2>Device &amp; Firmware</h2>
+          <div class="brand-tabs" role="tablist" aria-label="Brand filter">
+            <button type="button" class="tab active" data-brand="ALL">All</button>
+            <button type="button" class="tab" data-brand="iQOO">iQOO</button>
+            <button type="button" class="tab" data-brand="vivo">vivo</button>
+          </div>
+        </div>
+
+        <div class="preset-chips" id="presetChips" aria-label="Indian device presets"></div>
+
+        <form id="otaForm" class="form-grid">
+          <div class="field">
+            <label for="modelInput">Software Model</label>
+            <div class="input-action">
+              <input id="modelInput" name="model" type="text" placeholder="e.g. PD2453F_EX" required autocomplete="off" />
+              <button type="button" id="validateBtn" class="btn-secondary">Verify</button>
+            </div>
+            <div id="modelStatus" class="hint"></div>
+          </div>
+
+          <div class="field">
+            <label for="swInput">Base Software Version</label>
+            <input id="swInput" name="swVersion" type="text" placeholder="e.g. 17.2.11.5.W30" required autocomplete="off" />
+            <div class="hint">`.V000L1` is auto-normalized for `.W*` builds</div>
+          </div>
+
+          <div class="field">
+            <label>Package Mode</label>
+            <div class="segmented" id="modeSegmented">
+              <button type="button" class="seg active" data-mode="auto">Full → Auto Incr</button>
+              <button type="button" class="seg" data-mode="full">Full Only</button>
+              <button type="button" class="seg" data-mode="incr">Incremental</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="hostSelect">OTA Server</label>
+            <select id="hostSelect" name="host">
+              <option value="sysupgrade-api.vivoglobal.com">sysupgrade-api.vivoglobal.com (India / Global)</option>
+              <option value="asia-sysupgrade-api.vivoglobal.com">asia-sysupgrade-api.vivoglobal.com (Asia Mirror)</option>
+            </select>
+          </div>
+
+          <details class="advanced-box">
+            <summary>Advanced VGC &amp; Hardware Parameters</summary>
+            <div class="adv-grid">
+              <div class="field">
+                <label for="publicModelInput">Public Model</label>
+                <input id="publicModelInput" type="text" placeholder="e.g. I2405" />
+              </div>
+              <div class="field">
+                <label for="hwVerInput">Hardware Version (hwVer)</label>
+                <input id="hwVerInput" type="text" placeholder="Auto: &lt;model&gt;MA" />
+              </div>
+              <div class="field">
+                <label for="vgcSwInput">vgcSwVer</label>
+                <input id="vgcSwInput" type="text" value="17.2.1" />
+              </div>
+              <div class="field">
+                <label for="vgcCuInput">vgcCu</label>
+                <input id="vgcCuInput" type="text" value="V000" />
+              </div>
+              <div class="field">
+                <label for="chInput">Channel (ch)</label>
+                <input id="chInput" type="text" value="N" />
+              </div>
+              <div class="field">
+                <label for="cuInput">Customization (cu)</label>
+                <input id="cuInput" type="text" value="N" />
+              </div>
+              <div class="field">
+                <label for="cyInput">Country (cy)</label>
+                <input id="cyInput" type="text" value="IN" />
+              </div>
+              <div class="field">
+                <label for="imeiInput">IMEI (optional)</label>
+                <input id="imeiInput" type="text" placeholder="Auto-generated if empty" />
+              </div>
+            </div>
+          </details>
+
+          <button type="submit" id="checkBtn" class="btn-primary">
+            <span class="btn-label">Check Firmware Update</span>
+          </button>
+        </form>
+      </section>
+
+      <section class="card result-card hidden" id="resultCard">
+        <div class="result-header">
+          <div>
+            <span id="statusBadge" class="badge">Ready</span>
+            <h2 id="resultTitle">Query Result</h2>
+          </div>
+          <span id="resultMeta" class="meta-text"></span>
+        </div>
+
+        <div id="resultBody"></div>
+      </section>
+
+      <section class="card history-card">
+        <div class="section-head">
+          <h2>Recent Checks</h2>
+          <button type="button" id="clearHistoryBtn" class="btn-ghost">Clear</button>
+        </div>
+        <div id="historyList" class="history-list">
+          <p class="empty-state">No checks yet. Pick an Indian variant above and tap Check Firmware Update.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
